@@ -89,9 +89,9 @@
 ## 📈 GitHub Stats
 <div align=center>
   
-![GitHub Stats](https://streak-stats.demolab.com?user=muchammadwr&theme=default&hide_border=true)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muchammadwr&theme=default&show_icons=true&hide_border=true&count_private=true)
-![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=muchammadwr&theme=default&show_icons=true&hide_border=true&layout=compact)
+![GitHub Stats](https://streak-stats.demolab.com?user=muchammadwr&theme=react&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muchammadwr&theme=react&show_icons=true&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=muchammadwr&theme=react&show_icons=true&hide_border=true&layout=compact)
 
 </div>
 
