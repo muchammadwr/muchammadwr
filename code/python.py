@@ -1,7 +1,7 @@
 import qrcode
 from pathlib import Path
 
-url = "https://muchammadwr.my.canva.site/"
+url = "https://wildanhaya.my.id/"
 
 output_path = Path.cwd() / "images" / "github_qr.png"
 output_path.parent.mkdir(parents=True, exist_ok=True)
