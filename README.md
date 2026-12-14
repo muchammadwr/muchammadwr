@@ -84,13 +84,18 @@
   <img src="https://img.shields.io/badge/Google-4285F4?logo=google&logoColor=white&style=for-the-badge" height="30" alt="Google logo" />
 </div>
 
+<<<<<<< HEAD
 ## 📈 GitHub Stats
 
+=======
+## 📊 GitHub Stats
+>>>>>>> 689f05d6eb668e535edbdc905b37ec3b14d549e4
 <div align=center>
-  
-![GitHub Stats](https://streak-stats.demolab.com?user=muchammadwr&theme=react&hide_border=true)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muchammadwr&theme=react&show_icons=true&hide_border=true&count_private=true)
-![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=muchammadwr&theme=react&show_icons=true&hide_border=true&layout=compact)
+
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=muchammadwr&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=muchammadwr&theme=github_dark&hide_border=false)<br/>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 </div>
 
