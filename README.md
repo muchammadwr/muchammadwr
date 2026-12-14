@@ -43,8 +43,6 @@
 
 ## ⚙ Languages and Tools
 
-### IDE
-
 <div data-importer="techs" align="center">
   <img src="https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white&style=for-the-badge" height="30" alt="Jupyter logo" />
   <img width="12" />
@@ -87,6 +85,7 @@
 </div>
 
 ## 📈 GitHub Stats
+
 <div align=center>
   
 ![GitHub Stats](https://streak-stats.demolab.com?user=muchammadwr&theme=react&hide_border=true)
